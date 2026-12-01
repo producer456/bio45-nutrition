@@ -2,8 +2,8 @@
  "version": 1,
  "course": "40466",
  "coverage": "BIOL 45.01W dates as Canvas publishes them. Canvas is the source of record; this is a copy, and only as complete as what she has posted.",
- "lastSuccess": 1796139099.8291688,
- "lastAttempt": 1796139099.8291688,
+ "lastSuccess": 1796140916.389397,
+ "lastAttempt": 1796140916.389397,
  "error": "",
  "items": [
   {
@@ -221,6 +221,14 @@
    "due": "2026-11-29",
    "dueKind": "date",
    "milestone": false
+  },
+  {
+   "id": "canvas-40466-event-calendar-event-291991",
+   "title": "Week 11 Discussion: Nutrition over the Lifespan or Nutrition and Physical Activity- No late passes: Milestone 1",
+   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=12&year=2026#calendar_event_291991",
+   "due": "2026-12-06T07:59:00+00:00",
+   "dueKind": "instant",
+   "milestone": true
   },
   {
    "id": "canvas-40466-event-assignment-1219234",

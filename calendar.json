@@ -2,8 +2,8 @@
  "version": 1,
  "course": "40466",
  "coverage": "BIOL 45.01W dates as Canvas publishes them. Canvas is the source of record; this is a copy, and only as complete as what she has posted.",
- "lastSuccess": 1796137293.2519019,
- "lastAttempt": 1796137293.2519019,
+ "lastSuccess": 1796139099.8291688,
+ "lastAttempt": 1796139099.8291688,
  "error": "",
  "items": [
   {
@@ -226,6 +226,22 @@
    "id": "canvas-40466-event-assignment-1219234",
    "title": "Dietary Analysis Assignment - Individual Analysis",
    "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=12&year=2026#assignment_1219234",
+   "due": "2026-12-08",
+   "dueKind": "date",
+   "milestone": false
+  },
+  {
+   "id": "canvas-40466-event-assignment-1219250",
+   "title": "Part 3: Food\\, Energy and Water Nexus Project - NO LATE PASSES",
+   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=12&year=2026#assignment_1219250",
+   "due": "2026-12-08",
+   "dueKind": "date",
+   "milestone": false
+  },
+  {
+   "id": "canvas-40466-event-assignment-1219267",
+   "title": "Week 11 Discussion: Nutrition over the Lifespan or Nutrition and Physical Activity- No late passes",
+   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=12&year=2026#assignment_1219267",
    "due": "2026-12-08",
    "dueKind": "date",
    "milestone": false

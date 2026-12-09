@@ -2,42 +2,10 @@
  "version": 1,
  "course": "40466",
  "coverage": "BIOL 45.01W dates as Canvas publishes them. Canvas is the source of record; this is a copy, and only as complete as what she has posted.",
- "lastSuccess": 1796802168.278846,
- "lastAttempt": 1796802168.278846,
+ "lastSuccess": 1796803972.7657511,
+ "lastAttempt": 1796803972.7657511,
  "error": "",
  "items": [
-  {
-   "id": "canvas-40466-event-assignment-1242159",
-   "title": "Case Study 6: DASH Diet",
-   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=11&year=2026#assignment_1242159",
-   "due": "2026-11-08",
-   "dueKind": "date",
-   "milestone": false
-  },
-  {
-   "id": "canvas-40466-event-assignment-1219237",
-   "title": "Evaluating Scientific Articles 2",
-   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=11&year=2026#assignment_1219237",
-   "due": "2026-11-08",
-   "dueKind": "date",
-   "milestone": false
-  },
-  {
-   "id": "canvas-40466-event-assignment-1219277",
-   "title": "Week 7  Check in- Water\\, Electrolytes and Antioxidants",
-   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=11&year=2026#assignment_1219277",
-   "due": "2026-11-08",
-   "dueKind": "date",
-   "milestone": false
-  },
-  {
-   "id": "canvas-40466-event-assignment-1219278",
-   "title": "Week 7 Discussion Board: Water and Micronutrients I",
-   "url": "https://foothillcollege.instructure.com/calendar?include_contexts=course_40466&month=11&year=2026#assignment_1219278",
-   "due": "2026-11-08",
-   "dueKind": "date",
-   "milestone": false
-  },
   {
    "id": "canvas-40466-event-calendar-event-289451",
    "title": "Week 8 Discussion: Micronutrients related to vision\\, metabolism\\, bone and blood health: Milestone 1",
